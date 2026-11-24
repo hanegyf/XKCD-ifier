@@ -1,0 +1,11 @@
+// ==UserScript==
+// @name        XKCD-ifier
+// @namespace   https://github.com/hanegyf/xkcd-ifier
+// @version     0.2.0
+// @description Replace website images with relevant XKCDs
+// @match       https://en.wikipedia.org/wiki/*
+// @grant       GM_xmlhttpRequest
+// @connect     xkcd.com
+// @connect     imgs.xkcd.com
+// @run-at      document-idle
+// ==/UserScript==

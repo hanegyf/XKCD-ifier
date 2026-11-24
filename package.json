@@ -1,0 +1,15 @@
+{
+    "name": "xkcd-ifier",
+    "version": "0.2.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build:database": "node scripts/build-database.mjs",
+        "build": "node scripts/build.mjs",
+        "test": "node scripts/test-matcher.mjs",
+        "dev": "node scripts/build.mjs --watch"
+    },
+    "devDependencies": {
+        "esbuild": "^0.25.12"
+    }
+}
