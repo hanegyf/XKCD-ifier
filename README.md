@@ -13,7 +13,7 @@ I made this because Wikidia can often feel a bit boring, and the articles become
 
 1. Get a userscript manager. [Violentmonkey](https://violentmonkey.github.io/) is free and open source. Tampermonkey works too.
 2. Chromium People: Right click the manager's icon, hit *Manage Extension*, and turn on **Allow user scripts**. If yoou skip this, the script will fail without telling you. Older Chrome wants developer mode on at `chrome://extensions` instead. Firefox-based stuff doesn't need anything special.
-3. Click [this link](https://raw.githubusercontent.com/hanegyf/RelevantXKCD/main/dist/xkcd-ifier.user.js) and press install.
+3. Click [this link](https://raw.githubusercontent.com/hanegyf/XKCD-ifier/main/dist/xkcd-ifier.user.js) and press install.
 
 ## Try it
 
