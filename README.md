@@ -1,4 +1,4 @@
-# Relevant XKCD
+# XKCD-ifier
 
 A userscript that swaps the pictures on wikipedia articles with relevant XKCD comics; it picks using TD-IDF similarity (Term frequency-inverse document frequency weights, before using cosine similarity) by taking in the surrounding context of each image. If nothing matches well enough, it'll just grab a comic you haven't seen on the page yet. Also, it won't replace images that are too small, because comics should be readable and otherwise it makes it hard to read and all that.
 
